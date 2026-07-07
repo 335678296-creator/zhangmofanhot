@@ -56,6 +56,17 @@ git clone https://github.com/335678296-creator/zhangmofanhot.git .claude/skills/
 
 ---
 
+## 🌍 多平台：不只在 Claude Code
+
+它没有一行私有代码——核心是**方法论 + 知识库 + 提示词流程**，纯文本，天生可移植。
+Claude Code 只是**参考实现**。同一套核心可以搬到 **Coze / 扣子、Flowith、OpenClaw、任意 LLM，甚至做成 MCP**，让任何 agent 都能用。
+
+原理是「脑 / 手分离」：**脑**（方法论 + 钩子库）本来就跨平台，你只需在目标平台接好**三只手**（抓逐字稿 / 存用户定位 / 存产出）——而且三只手都能降级成"让用户手动做"，所以哪怕最简单的平台也能跑。
+
+👉 完整逐平台落地映射见 **[PORTING.md](PORTING.md)**。结构化知识库（可直接导入 Coze/Flowith）见 [`references/hook-library.json`](references/hook-library.json)。
+
+---
+
 ## 优势
 
 - **产出能直接用**，不是读后感。给的是钩子模板 + 选题卡 + 脚本骨架，不是一大段「它用了悬念手法」的空话。
@@ -106,12 +117,14 @@ zhangmofanhot/
 ├── SKILL.md                        # 主流程（6 步）
 ├── references/
 │   ├── hook-library.md             # 通用爆款钩子类型 + 结构模板（12 钩子 / 5 结构）
+│   ├── hook-library.json           # 上者的机器可读版（供 Coze/Flowith 导入知识库）
 │   ├── profile-template.md         # 首次填定位的引导 + 档案格式
 │   └── output-templates.md         # 钩子模板 / 选题卡 / 脚本骨架格式
 ├── examples/
 │   └── example-teardown.md         # 一个完整拆解示例
 ├── assets/
 │   └── hero.png                    # 首图（张三岁长卷）
+├── PORTING.md                      # 多平台移植指南（Coze/Flowith/OpenClaw/MCP…）
 ├── LICENSE
 └── README.md
 ```

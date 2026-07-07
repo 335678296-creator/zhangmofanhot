@@ -1,0 +1,41 @@
+{
+  "name": "zhangmofanhot-hook-library",
+  "version": "1.0",
+  "description": "通用爆款钩子库的机器可读版。可直接导入 Coze / Flowith 等平台当知识库，或供任何 agent 检索。配套人类可读版：hook-library.md",
+  "license": "MIT",
+  "hooks": [
+    { "id": "H1", "name_cn": "好奇缺口", "name_en": "Curiosity Gap", "mechanism": "制造一个必须看完才知道答案的信息缺口", "example": "我发现一个99%的人都不知道的…" },
+    { "id": "H2", "name_cn": "反直觉暴论", "name_en": "Contrarian Take", "mechanism": "挑战常识，激发『真的假的？』", "example": "你越努力，其实越穷" },
+    { "id": "H3", "name_cn": "痛点堆叠", "name_en": "Pain-Point Stack", "mechanism": "一口气甩3个以上真实痛点，让人对号入座", "example": "熬夜/久坐/外卖，你中了几个？" },
+    { "id": "H4", "name_cn": "数字清单", "name_en": "Numbers & Lists", "mechanism": "具体数字给确定感 + 收藏欲", "example": "5个让你月入翻倍的习惯" },
+    { "id": "H5", "name_cn": "极端对比", "name_en": "Extreme Contrast", "mechanism": "反差越大越勾人", "example": "月薪3千 vs 月薪5万，差的是这一件事" },
+    { "id": "H6", "name_cn": "错过焦虑", "name_en": "FOMO / Urgency", "mechanism": "害怕错过时代/红利/机会", "example": "还没做X的人，正在错过…" },
+    { "id": "H7", "name_cn": "身份点名", "name_en": "Identity Call-out", "mechanism": "精准喊出某类人，『说的就是我』", "example": "有这5个特征的人，天生适合X" },
+    { "id": "H8", "name_cn": "利害后果", "name_en": "Stakes", "mechanism": "不看/不改会有严重后果", "example": "再这样下去，你会…" },
+    { "id": "H9", "name_cn": "故事示弱", "name_en": "Story & Vulnerability", "mechanism": "真实脆弱建立强共情", "example": "那年我被裁员，才明白一件事" },
+    { "id": "H10", "name_cn": "权威实证", "name_en": "Authority & Proof", "mechanism": "资格背书或当场证明降低怀疑", "example": "我做了10年X，说句实话…" },
+    { "id": "H11", "name_cn": "内幕秘密", "name_en": "Insider Secret", "mechanism": "揭露圈内不告诉你的事", "example": "这个行业没人会告诉你…" },
+    { "id": "H12", "name_cn": "前后对比", "name_en": "Before-After", "mechanism": "可视化的转变结果最有说服力", "example": "30天，我从X变成了Y" }
+  ],
+  "structures": [
+    { "id": "S1", "name_cn": "黄金五段式", "flow": "钩子 → 建立情境 → 展开价值 → 证明 → 收口", "fit": "最通用" },
+    { "id": "S2", "name_cn": "清单式", "flow": "钩子(数字预告) → 逐条输出(结论+解释+行动) → 收口", "fit": "干货收藏型，信息密度是命" },
+    { "id": "S3", "name_cn": "故事弧", "flow": "钩子(冲突/悬念) → 铺垫 → 转折 → 领悟(认知反转) → 升华", "fit": "情感/成长/人设类，靠共情" },
+    { "id": "S4", "name_cn": "问题-解决", "flow": "痛点场景(放大痛) → 常规解法为什么不行 → 我的解法 → 效果证明 → 行动指令", "fit": "种草/教学/工具类" },
+    { "id": "S5", "name_cn": "破除迷思", "flow": "大家都以为X(立靶) → 其实不对 → 真相是Y → 为什么 → 你该怎么做", "fit": "认知/科普/避坑类" }
+  ],
+  "retention_tactics": [
+    "持续小钩子：每15-30秒抛一个新悬念/新反转",
+    "进度承诺：『第3点最重要』『看到最后有彩蛋』",
+    "反常识纠错：每隔一段推翻一个旧认知",
+    "具体化：把抽象说成画面/数字/五感",
+    "视觉反馈：教学/演示类每步给可见结果"
+  ],
+  "interaction_signals": [
+    { "signal": "收藏 > 点赞", "means": "以后要用的获得感", "content_type": "干货/清单/教程" },
+    { "signal": "评论异常高", "means": "争议、共鸣、或强烈对号入座", "content_type": "观点/情感/身份点名" },
+    { "signal": "转发高", "means": "这说出了我的心声/身份", "content_type": "金句/立场/群体认同" },
+    { "signal": "点赞高但收藏评论低", "means": "爽/好看但不深", "content_type": "情绪/颜值/娱乐" },
+    { "signal": "完播高", "means": "钩子和节奏都稳", "content_type": "值得研究它的留人手法" }
+  ]
+}
