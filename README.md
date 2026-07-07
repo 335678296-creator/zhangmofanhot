@@ -1,5 +1,7 @@
 # zhangmofanhot 🪝
 
+![zhangmofanhot：刷到别人的爆款 → 拆开它的爆款逻辑 → 认识我自己 → 拼成我的 → 长出我能拍的选题](assets/hero.png)
+
 **拆解别人的爆款视频，变成你自己能直接拍的选题。**
 
 一个开源的 [Claude Code](https://claude.com/claude-code) skill。给它一条博主视频的链接或逐字稿，
@@ -108,6 +110,8 @@ zhangmofanhot/
 │   └── output-templates.md         # 钩子模板 / 选题卡 / 脚本骨架格式
 ├── examples/
 │   └── example-teardown.md         # 一个完整拆解示例
+├── assets/
+│   └── hero.png                    # 首图（张三岁长卷）
 ├── LICENSE
 └── README.md
 ```
