@@ -60,7 +60,7 @@
 
 ## 落档格式
 
-一次拆解的完整产出，存成一个 markdown 文件到 `./hook-lab-output/`：
+一次拆解的完整产出，存成一个 markdown 文件到 `./zhangmofanhot-output/`：
 
 ```
 # 拆解：<博主/关键词>
